@@ -1,5 +1,7 @@
 # Freelancer Self-Onboarding
 
+![Freelancer Self-Onboarding: Start client work in the right account and workspace.](.github/branding/banner.jpg)
+
 Give Codex or Claude Code a client folder and a work email. The skill records which account and workspace each connector should use. Before starting a deliverable, the agent reads that folder's identity and checks the connections the task needs.
 
 For example, suppose the folder expects `alex@northwind.example` and the Google Drive connector reports `alex@southwind.example`. The agent pauses before opening the brief or drafting from it. Once the operator selects the Northwind connection, the agent checks the email and shared drive again and resumes the task.
